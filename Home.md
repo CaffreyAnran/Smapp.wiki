@@ -5,4 +5,4 @@
 
 [Non-Functional-Requirement  Document](https://github.com/CaffreyAnran/Smapp/wiki/Non-Functional-Requirements)
 
-[Use Case Diaram](https://github.com/CaffreyAnran/FACT-System-Project/wiki/Week-5-Use-Case-Diagram)
+[Use Case Diaram](https://github.com/CaffreyAnran/Smapp/wiki/Use-Case-Diagram)
