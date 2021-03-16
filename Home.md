@@ -1,6 +1,6 @@
 Welcome to the Smapp wiki!
 
-[Functional-Requirement Document](https://github.com/CaffreyAnran/FACT-System-Project/wiki/Functional-Requirement)
+[Functional-Requirement Document](https://github.com/CaffreyAnran/Smapp/wiki/Functional-Requirements)
 
 [Non-Functional-Requirement  Document](https://github.com/CaffreyAnran/FACT-System-Project/wiki/Non-Functional-Requirement)
 
