@@ -1,4 +1,5 @@
-Welcome to the Smapp wiki!
+# Project Document for the Smapp Project
+
 
 [Functional-Requirement Document](https://github.com/CaffreyAnran/Smapp/wiki/Functional-Requirements)
 
